@@ -13,9 +13,9 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
 ---
 
 ## Ressources
+- [Documentation officielle Stream Chat](https://getstream.io/chat/docs)
 - [Guide d'implémentation Stream Chat](https://getstream.io/chat/docs/react-native/)
 - [API Reference](https://getstream.io/chat/docs/javascript/)
-- [Documentation officielle Stream Chat](https://getstream.io/chat/docs)
 
 
 ---
