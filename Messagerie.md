@@ -8,7 +8,6 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
 ## Technologies utilisées
 - **React Native** (Expo)
 - **Stream Chat** (`stream-chat` & `stream-chat-expo`)
- - [Documentation officielle Stream Chat](https://getstream.io/chat/docs)
 - **Base de données locale** pour archiver les relations de chat
 
 ---
@@ -16,6 +15,8 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
 ## Ressources
 - [Guide d'implémentation Stream Chat](https://getstream.io/chat/docs/react-native/)
 - [API Reference](https://getstream.io/chat/docs/javascript/)
+- [Documentation officielle Stream Chat](https://getstream.io/chat/docs)
+
 
 ---
 
