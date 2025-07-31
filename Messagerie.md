@@ -32,7 +32,7 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
 
 ---
 
-## 📁 Fichier principal
+## Fichier principal
 
 Le composant principal est situé ici :  
 `src/screens/ChatScreen.tsx`
