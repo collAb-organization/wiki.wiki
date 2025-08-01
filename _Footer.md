@@ -1,6 +1,6 @@
 findmyteammates@gmail.com
 
-Aaron Alofa
+Aaron Alofa  
 Frédérique Légaré   
 Émerick Castonguay-Born   
 Marc-Olivier Bisson   
