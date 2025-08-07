@@ -27,4 +27,5 @@ Le composant principal est situé ici :
 
 L'affichage de la note se fait sur la page :  
 `src\components\Profile.tsx`
+
 ---
