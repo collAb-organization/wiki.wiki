@@ -1,7 +1,8 @@
 # Module d'évaluation
 
 ## Objectif
-Permettre aux utilisateurs
+Permettre aux utilisateurs d’évaluer leurs coéquipiers sur une échelle de 1 à 5. Cette fonctionnalité permet également de consulter la moyenne des évaluations reçues par chaque utilisateur, afin d’aider à déterminer s’il pourrait être un bon coéquipier.
+
 ---
 
 ## Technologies utilisées
