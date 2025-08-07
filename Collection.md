@@ -23,8 +23,9 @@ Permettre aux utilisateurs d'ajouter d'autres personnes dans leur liste de favor
 1. **Fonctionnalité de blocage**  
    Le blocage est fait a l'interne à l’aide d’une table dans notre base de données. Une personne bloquée est ajoutée à la table, puis filtrée pour ne plus s’afficher dans la liste de l’utilisateur qui l’a bloquée. De plus, la personne qui a été bloquée ne verra plus l’utilisateur qui l’a bloquée, peu importe l’endroit dans l’application.
 
-2. **Historique de chat**
-   L'historique ne garde pas les conversation, tous ce qui est relié au chat est géré par stream-chat. L'historique garde seulement la relation entre les deux utilisateurs. On sait donc qu'une conversation a eu lieu entre les deux utilisateurs, mais c'est la seule informations que nous avons dans notre base de donneé.
+2. **Historique de chat**  
+   L'historique ne conserve pas les conversations elles-mêmes : tout ce qui est lié au chat est géré par Stream-Chat. L'historique en base de données garde uniquement la relation entre les deux utilisateurs. Ainsi, on sait qu’une conversation a eu lieu entre eux, mais c’est la seule information enregistrée dans notre base de données.
+
 
 
 ---
