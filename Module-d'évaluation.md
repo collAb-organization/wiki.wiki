@@ -6,7 +6,6 @@ Permettre aux utilisateurs d’évaluer leurs coéquipiers sur une échelle de 1
 ---
 
 ## Technologies utilisées
-- **React Native** (Expo)
 - **react-native-vector-icons/FontAwesome**
 - **Base de données locale** pour sauvegarder les évaluations
 
