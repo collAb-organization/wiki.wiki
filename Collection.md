@@ -5,6 +5,11 @@ Permettre aux utilisateurs d'ajouter d'autres personnes dans leur liste de favor
 
 ---
 
+## Technologies utilisées
+- **Base de données locale** pour sauvegarder l'historique de chat, les favoris et gérer la possibilitée de bloquer
+
+---
+
 ## Fonctionnalités proposées  
 - **Onglet Favoris**  
   - Un appui rapide sur le carré de la personne mène à son profil.  
