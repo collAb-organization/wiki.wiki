@@ -1,53 +1,30 @@
 # Module d'évaluation
 
 ## Objectif
-Permettre au utilisateur
+Permettre aux utilisateurs
 ---
 
 ## Technologies utilisées
 - **React Native** (Expo)
 - **react-native-vector-icons/FontAwesome**
-- **Base de données locale** pour archiver les relations de chat
+- **Base de données locale** pour sauvegarder les évaluations
 
 ---
 
 ## Fonctionnement général
 
-1. **Connexion à Stream Chat**  
-   Lors de l’ouverture de la page de chat, l’utilisateur courant est connecté à Stream Chat grâce à un token de développement (`client.devToken`). Cela permet une configuration rapide sans authentification côté serveur.
-
-2. **Création du channel**  
-   - Un ID unique de channel est généré à partir des deux identifiants d’utilisateurs (triés par ordre alphabétique).
-   - Un canal de type `messaging` est créé si besoin (si on en a pas déjà un pour cette conversation), puis surveillé (`watch()`).
-   - L'autre utilisateur est **temporairement connecté** à Stream pour être ajouté comme membre du canal (cela contourne les restrictions de rôle sur la plateforme de Stream-Chat).
-
-3. **Archivage local**  
-   Une fois le channel créé, la combinaison `(userA, userB)` est enregistrée deux fois (dans les deux directions) dans une table locale `userChatArchiveTable` via `addUserChatArchive`.
-
-4. **Affichage du chat**  
-   Une fois prêt :
-   - Le nom de l’utilisateur contacté s’affiche en haut de la page.
-   - Les messages sont rendus avec `<MessageList />` et l’entrée via `<MessageInput />`.
+1. L'utilisateur se rend sur la page du profil de la personne.
+2. Il clique sur le nombre d'étoiles représentant la note.
+3. Une fois noté, il doit confirmer qu'il veut bien attribuer cette note puisqu'il ne pourra pas la changer par la suite.
+4. La note affichée sur le profil de la personne est une moyenne de toutes les notes.
 
 ---
 
 ## Fichier principal
 
 Le composant principal est situé ici :  
-`src/screens/ChatScreen.tsx`
+`src\components\Profile\ProfileView.tsx`
 
+L'affichage de la note se fait sur la page :  
+`src\components\Profile.tsx`
 ---
-
-## Ressources
-- [Documentation officielle Stream Chat](https://getstream.io/chat/docs)
-- [Guide d'implémentation Stream Chat](https://getstream.io/chat/docs/react-native/)
-- [API Reference](https://getstream.io/chat/docs/javascript/)
-
-
----
-
-## Installation
-
-```bash
-npm install stream-chat stream-chat-expo
-
