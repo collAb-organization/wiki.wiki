@@ -2,6 +2,10 @@
 
 Dans le cadre de notre projet de fin d'étude, il y a plusieurs améliorations auxquelles nous avons pensé mais que nous n'avons pas eu l'occasion d'implémenter, faute de temps.
 
+## Mécanisme de déconnexion
+
+Présentement, l'utilisateur se connecte une fois à l'application sur l'appareil de son choix et est obligé d'utiliser ce compte indéfiniment.   Il faut mettre en place un bouton de déconnexion en cas de prêt de l'appareil ou d'un changement d'école ( donc un nouveau compte!).
+
 ## Tests
 
 Un des aspects de l'application qui devrait être amélioré est l'implémentation d'une suite de test plus robustes.
