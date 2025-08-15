@@ -14,7 +14,7 @@ Vous aurez besoin de [NodeJS](https://nodejs.org). Nous recommandons la dernièr
 ### Variables d'environnements (.env)
 À la racine du dossier `find-my-teammates`, vous devrez créer le fichier `.env`. Celui-ci devra suivre cette structure :
 ```
-DATABASE_URL=
+DATABASE_URL=postgresql://neondb_owner:npg_n0piCQFZP8vO@ep-polished-pine-a5ys8bzz-pooler.us-east-2.aws.neon.tech/neondb?sslmode=require
 ``` 
 
 > Ce wiki étant dans un _repo_ public, nous ne donnerons la valeur à mettre ici pour des raisons de sécurité. Pour obtenir la valeur à 
