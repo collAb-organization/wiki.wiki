@@ -29,7 +29,7 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
 4. **Détails d’un Pokémon**  
    `getPokemon(name)` appelle  
    `GET https://pokeapi.co/api/v2/pokemon/{name}`  
-   ➜ Renvoie `{ id, name, image, types[] }` (image issue des images PokeAPI), utilisé par le UI.
+   ➜ Renvoie `{ id, name, image, types[] }` (images issue de celles de PokeAPI), utilisé par le UI.
 
 5. **Intégration UI**  
    - **Sélecteur**: `src/components/EditProfile/PokemonSelector.tsx`  
