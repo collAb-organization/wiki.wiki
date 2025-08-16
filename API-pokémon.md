@@ -35,7 +35,7 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
    - **Sélecteur**: `src/components/EditProfile/PokemonSelector.tsx`  
      - champ de recherche + liste de suggestions  
      - bouton **Aléatoire**  
-     - rendu de l’image et les types du Pokémon
+     - rendu de l’image et des types du Pokémon
    - **Flux profil**: `src/hooks/useProfileData.tsx`  
      - affiche les informations du Pokémon selon la recherche faites ou le pokémon aléatoire trouvé  
      - sauvgarde le nom du pokémon dans le profil de l'utilisateur
