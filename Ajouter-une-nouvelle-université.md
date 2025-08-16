@@ -1,8 +1,13 @@
 Pour ajouter une nouvelle école dans le système, il faut commencer par obtenir les informations suivantes :
+
 •	Le nom de l’école;
+
 •	Deux ou trois sigles de cours donnés par cette école (incluant le cours et le groupe) pour remplir l’exemple dans la base de données (« LOG210-01, GTI320-02, etc. »)
+
 •	Déterminer une expression régulière correspondant au format du courriel des membres du corps étudiant
+
 •	Déterminer une expression régulière correspondant au format des sigles de cours donnés par cette école (incluant le cours et le groupe)
+
 Ensuite, comme le système n’a pas encore de page ou de compte administratif, pour insérer les données, il faut les mettre directement dans la base de données. Il faut donc ouvrir l’interface de la base de données. Pour ce faire, il faut :
 1.	Ouvrir le projet dans Visual Studio Code.
 2.	Ouvrir un terminal.
