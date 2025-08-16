@@ -42,26 +42,30 @@ Les photos des utilisateurs sont enregistrées dans la base de données Realtime
    - Les méthodes suivantes se retrouvent dans `src/services/UserPicturesService.ts` :
      - `getUserPicture(userId)` retourne la photo de profil de l'utilisateur en base64 sous forme de chaîne de caractères.
      - `uploadUserPicture(userId, photoBase64)` insère la photo dans la base de données Realtime Database en l'associant à l'utilisateur.
-2. ** Structure des données**
+
+2. **Structure des données**
+
 Du côté de Firebase, notre Realtime Database enregistre les photos sous le format suivant :
 
 
+ 
 
-	`{Users:{
+    users:{
 
-		1: {
+          1: {
 
-                   Photo: [photo de profil de l’utilisateur 1 sous forme base64]
-		},
+              photo: [photo de profil de l’utilisateur 1 sous forme base64]
+          },
 
-		2 : {
+          2 : {
 
-			Photo : [photo de profil de l’utilisateur 2 sous forme base64]
+              photo : [photo de profil de l’utilisateur 2 sous forme base64]
 
-		},
+          },
 
-		…}`
+          …
 
+    }
 
 
 
@@ -76,7 +80,6 @@ Pour permettre l’affichage, il faut utiliser une balise de type Image avec un 
 ### Fichiers principaux
 - `src/config/firebaseConfig.ts` – configuration de Firebase
 - `src/services/UserPicturesService.ts` – service permettant d'accéder à la base de données Realtime Database
-- `src/screens/LoginScreen.tsx` – écrans d’authentification
 
 ## Installation
 ```bash
