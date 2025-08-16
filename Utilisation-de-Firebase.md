@@ -36,6 +36,11 @@ Firebase est utilisé dans l’application pour deux principales raisons :
 ## Base de données temps réel
 ...
 
+## Installation
+```bash
+npm install firebase
+```
+
 ## Ressources
 - [Firebase Auth Documentation](https://firebase.google.com/docs/auth)
 - [Firebase Realtime Database](https://firebase.google.com/docs/database)
