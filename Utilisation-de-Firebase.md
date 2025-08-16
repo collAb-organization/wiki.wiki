@@ -3,7 +3,7 @@
 ## Objectif
 Firebase est utilisé dans l’application pour deux principales raisons :
 1. **Authentification** des utilisateurs (via Firebase Authentication).
-2. **Base de données en temps réel**...
+2. **Base de données en temps réel** pour l'enregistrement des photos de profil
 
 ## Authentification
 ### Technologies utilisées
