@@ -34,7 +34,32 @@ Firebase est utilisé dans l’application pour deux principales raisons :
 - `src/screens/LoginScreen.tsx` – écrans d’authentification
 
 ## Base de données temps réel
-...
+Les photos des utilisateurs sont enregistrées dans la base de données Realtime Database de Firebase. Ce sont les seules données qui ne se situent pas dans la base de données NeonDB. 
+
+La communication avec cette base de données se fait grâce au UserPicturesService (find-my-teammates/src/services/UserPicturesService.ts). Ce dernier offre des fonctions permettant de retourner la photo de profil d’un utilisateur en fonction de son identifiant unique et d’enregistrer la photo nouvellement prise d’un utilisateur. Comme l’affichage dans les pages se fait grâce à la photo sous forme base64, la fonction retourne ce format, qui est également celui dans lequel elle est enregistrée sur Firebase.
+
+Pour permettre l’affichage, il faut utiliser une balise de type Image avec un URI spécifiant le base64 de la photo. Le résultat ressemble à ce qui suit :
+
+<Image source={{ uri: data:image/jpeg;base64,${image en base64}}} style={styles.image} />
+
+Du côté de Firebase, notre Realtime Database enregistre les photos sous le format suivant :
+
+{
+	Users:{
+		1: {
+Photo: [photo de profil de l’utilisateur 1 sous forme base64]
+		},
+		2 : {
+			Photo : [photo de profil de l’utilisateur 2 sous forme base64]
+		},
+		3 :{
+			Photo : [photo de profil de l’utilisateur 3 sous forme base64]
+		},
+		…
+}
+
+L’accès à la base de données se fait grâce à la configuration contenue dans le fichier firebaseConfig.ts. 
+
 
 ## Installation
 ```bash
