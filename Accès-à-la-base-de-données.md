@@ -166,7 +166,7 @@ npm install drizzle-orm @neondatabase/serverless
 npx drizzle-kit push # -> Après avoir mis à jour db/schema
 
 # Studio Drizzle en local
-npm run db   # -> ouvre Drizzle Studio (configuré dans package.json)
+npm run db # -> Ouvre Drizzle Studio (configuré dans package.json)
 ```
 ➡️ Après l'exécution de la commande pour Drizzle studio, il est possible d'ouvrir le lien donné. Cela permet d'afficher sur le web les tables ainsi que leurs données.
 
