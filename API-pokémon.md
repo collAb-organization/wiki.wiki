@@ -41,11 +41,11 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
      - sauvgarde le nom du pokémon dans le profil de l'utilisateur
 
 ## Fichiers principaux
-- src/API/PokeAPI.ts — Hook usePokeApi (liste, recherche, aléatoire, détail)
-- src/entities/Pokemon.ts — Interface des données du Pokémon
-- src/components/EditProfile/PokemonSelector.tsx — Composant du UI sélecteur (recherche + bouton aléatoire + image/types)
-- src/hooks/useProfileData.tsx — Intégration au profil utilisateur (états, actions, persistance)
-- src/pages/EditProfile.tsx — Page d’édition avec le composant PokemonSelector
+- `src/API/PokeAPI.ts` — Hook usePokeApi (liste, recherche, aléatoire, détail)
+- `src/entities/Pokemon.ts` — Interface des données du Pokémon
+- `src/components/EditProfile/PokemonSelector.tsx` — Composant du UI sélecteur (recherche + bouton aléatoire + image/types)
+- `src/hooks/useProfileData.tsx` — Intégration au profil utilisateur (états, actions, persistance)
+- `src/pages/EditProfile.tsx` — Page d’édition avec le composant PokemonSelector
 
 ## Ressources
 - [PokeAPI](https://pokeapi.co/)
