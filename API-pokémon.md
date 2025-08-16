@@ -10,7 +10,7 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
 
 ## Technologies utilisées
 - **React Native**
-- **Hook custom** `usePokeApi()` (fichier: `src/API/PokeAPI.ts`)
+- **Hook personnalisé** `usePokeApi()` (fichier: `src/API/PokeAPI.ts`)
 - **PokeAPI** – endpoints REST publics
 
 ## Fonctionnement général
