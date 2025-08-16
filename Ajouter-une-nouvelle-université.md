@@ -20,7 +20,7 @@ Ensuite, comme le système n’a pas encore de page ou de compte administratif, 
 9.	Cliquer sur le bouton pour ajouter une nouvelle entrée.
 10.	Remplir cette entrée avec les informations obtenues plus tôt. Laisser l’id vide, il sera populé automatiquement.
 
-Finalement, il faudra obtenir les programmes associés à cette école grâce à un script de scraping réalisé avec Puppeteer (SOURCE). Pour ce faire, il faudra :
+Finalement, il faudra obtenir les programmes associés à cette école grâce à un script de scraping réalisé avec Puppeteer ([SOURCE](https://pptr.dev/)). Pour ce faire, il faudra :
 1.	Modifier la fonction populatePrograms située dans le fichier DBPopulator.ts (find-my-teammates/src/db/scripts/DBPopulator.ts). 
 2.	Dans ce fichier, il faudra appeler un instancier et appeler les fonctions d’un nouveau Scraper, similaire à celui situé dans le fichier ScrapeUqam.ts (find-my-teammates/src/db/scripts/scrape/ ScrapeUqam.ts). 
 3.	Ce script devra obtenir les données relatives aux différents programmes (minimalement les noms, le nombre de crédits et le cycle du programme). Ensuite, il devra insérer ces données dans la table schools_programs en s’assurant que ceux-ci soient associés à l’école précédemment insérée.
