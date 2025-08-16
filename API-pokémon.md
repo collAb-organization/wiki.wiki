@@ -4,7 +4,7 @@
 Permettre à l’utilisateur d’associer un **Pokémon** à son profil via le **PokeAPI**, avec :
 - **Recherche instantanée** (auto-complétion sur les 151 Pokémon de la première génération),
 - **Sélection aléatoire**,
-- **Affichage enrichi** (image & types).
+- **Affichage** (image & types).
 
 Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisateur et représenter l'inspiration que le design de l'application a qui était de se rapprocher de l'aspect des cartes pokémon.
 
