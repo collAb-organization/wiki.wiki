@@ -1,8 +1,11 @@
 Pour ajouter une nouvelle école dans le système, il faut commencer par obtenir les informations suivantes :
 
 •	Le nom de l’école;
+
 •	Deux ou trois sigles de cours donnés par cette école (incluant le cours et le groupe) pour remplir l’exemple dans la base de données (« LOG210-01, GTI320-02, etc. »)
+
 •	Déterminer une expression régulière correspondant au format du courriel des membres du corps étudiant
+
 •	Déterminer une expression régulière correspondant au format des sigles de cours donnés par cette école (incluant le cours et le groupe)
 
 Ensuite, comme le système n’a pas encore de page ou de compte administratif, pour insérer les données, il faut les mettre directement dans la base de données. Il faut donc ouvrir l’interface de la base de données. Pour ce faire, il faut :
@@ -16,6 +19,7 @@ Ensuite, comme le système n’a pas encore de page ou de compte administratif, 
 8.	Naviguer dans la base de données jusqu’à la table schools.
 9.	Cliquer sur le bouton pour ajouter une nouvelle entrée.
 10.	Remplir cette entrée avec les informations obtenues plus tôt. Laisser l’id vide, il sera populé automatiquement.
+
 Finalement, il faudra obtenir les programmes associés à cette école grâce à un script de scraping réalisé avec Puppeteer (SOURCE). Pour ce faire, il faudra :
 1.	Modifier la fonction populatePrograms située dans le fichier DBPopulator.ts (find-my-teammates/src/db/scripts/DBPopulator.ts). 
 2.	Dans ce fichier, il faudra appeler un instancier et appeler les fonctions d’un nouveau Scraper, similaire à celui situé dans le fichier ScrapeUqam.ts (find-my-teammates/src/db/scripts/scrape/ ScrapeUqam.ts). 
