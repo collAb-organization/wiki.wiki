@@ -7,7 +7,6 @@ Le système ajuste dynamiquement les poids des critères en fonction de la **var
 - Plus la variance d’un critère est faible, plus son poids augmente.  
 Aucune logique de rejet n’est actuellement intégrée : une forte compatibilité ne garantit pas forcément un bon fonctionnement en réalité.
 
----
 
 ## Technologies utilisées
 
@@ -16,7 +15,6 @@ Aucune logique de rejet n’est actuellement intégrée : une forte compatibilit
 - **Similarité cosinus pondérée** pour calculer les scores de compatibilité  
 - **Ajustement automatique des poids** basé sur la variance des critères des 5 derniers favoris
 
----
 
 ## Fonctionnement général
 
@@ -27,20 +25,17 @@ Lors de l’appel à `calculateCompatibilitiesForUserInCourse(userId, coursGroup
 - Application de la **similarité cosinus pondérée**
 - Insertion ou mise à jour du score dans `userCompatibilitiesTable`
 
----
 
 ### 2. Affichage des suggestions
 - Récupération via `getCompatibilitiesForUserInCourse(userId, coursGroupe)`
 - Résultats triés par score décroissant
 
----
 
 ### 3. Archivage des favoris
 Lorsqu’un utilisateur sélectionne un coéquipier :
 - Ajout dans `userFavoritesTable`
 - Enregistrement de l’action dans `suggestionLogsTable`
 
----
 
 ### 4. Adaptation automatique des poids
 Tous les 5 favoris :
@@ -49,13 +44,11 @@ Tous les 5 favoris :
 - Poids ajustés : plus la variance est faible, plus le poids augmente
 - Mise à jour des poids personnalisés dans `userWeightsTable`
 
----
 
 ## Fichiers principaux
 - **`DataManipulator.ts`** : contient les fonctions `calculateCompatibilitiesForUserInCourse`, `adaptUserWeights`, `addUserFavorite`, etc.  
 - **`schema.ts`** : définit les tables PostgreSQL utilisées dans le système
 
----
 
 ## Tables PostgreSQL utilisées
 
@@ -67,7 +60,6 @@ Tous les 5 favoris :
 | `suggestion_logs`      | Journal des suggestions acceptées pour adaptation automatique      |
 | `user_favorites`       | Historique des favoris choisis par l’utilisateur                   |
 
----
 
 ## Ressources
 - [Cosine Similarity](https://www.sciencedirect.com/topics/computer-science/cosine-similarity#:~:text=Cosine%20similarity%20measures%20the%20similarity,document%20similarity%20in%20text%20analysis.)
