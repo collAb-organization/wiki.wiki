@@ -14,7 +14,7 @@ Vous aurez besoin de [NodeJS](https://nodejs.org). Nous recommandons la dernièr
 ### Variables d'environnements (.env)
 À la racine du dossier `find-my-teammates`, vous devrez créer le fichier `.env`. Celui-ci devra suivre cette structure :
 ```
-DATABASE_URL=...
+DATABASE_URL={connection_string}
 ``` 
 
 > Ce wiki étant dans un _repo_ public, nous ne donnerons pas la valeur à mettre ici pour des raisons de sécurité. Pour obtenir la valeur à 
