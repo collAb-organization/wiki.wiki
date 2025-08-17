@@ -172,7 +172,7 @@ npm run db # -> Ouvre Drizzle Studio (configuré dans package.json)
 
 ### .env
 ```bash
-DATABASE_URL=postgresql://neondb_owner:npg_n0piCQFZP8vO@ep-polished-pine-a5ys8bzz-pooler.us-east-2.aws.neon.tech/neondb?sslmode=require
+DATABASE_URL=...
 ```
 
 ## Ressources
