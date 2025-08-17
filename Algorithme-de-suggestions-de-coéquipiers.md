@@ -10,7 +10,7 @@ Aucune logique de rejet n’est actuellement intégrée : une forte compatibilit
 
 ## Technologies utilisées
 
-- **Base de données locale** pour stocker les préférences, les poids, et l’historique des interactions (`userFavoritesTable`, `suggestionLogsTable`, etc.)  
+- **Base de données neon** pour stocker les préférences, les poids, et l’historique des interactions (`userFavoritesTable`, `suggestionLogsTable`, etc.)  
 - **Vecteurs pondérés** représentant les préférences utilisateurs  
 - **Similarité cosinus pondérée** pour calculer les scores de compatibilité  
 - **Ajustement automatique des poids** basé sur la variance des critères des 5 derniers favoris
