@@ -68,3 +68,12 @@ navigate("MyNewScreen", { message: "L'application Find My Teammates est la meill
 // Navigation sans paramètres
 navigate("MyNewScreen");
 ```
+
+## Fichiers principaux
+
+Les fichiers de navigations se trouvent dans le répertoire `src/navigation`
+- `AppNavigator.tsx`
+- `MainNavigator.tsx`
+- `AuhtenticationNavigator.tsx`
+- `BottomTabNavigator.tsx`
+- `RouteParams.ts`
