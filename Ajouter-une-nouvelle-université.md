@@ -2,7 +2,6 @@
 
 Permettre aux développeurs d'ajouter de nouvelles écoles supportées
 
-___________________________________________
 ## 1. Obtention d'information
 
 Pour ajouter une nouvelle école dans le système, il faut commencer par obtenir les informations suivantes :
@@ -15,7 +14,7 @@ Pour ajouter une nouvelle école dans le système, il faut commencer par obtenir
 
 •	Déterminer une expression régulière correspondant au format des sigles de cours donnés par cette école (incluant le cours et le groupe)
 
-__________________________________________
+
 ## 2. Ajout de l'école
 Ensuite, comme le système n’a pas encore de page ou de compte administratif, pour insérer les données, il faut les mettre directement dans la base de données. Il faut donc ouvrir l’interface de la base de données. Pour ce faire, il faut :
 1.	Ouvrir le projet dans Visual Studio Code.
@@ -29,7 +28,7 @@ Ensuite, comme le système n’a pas encore de page ou de compte administratif, 
 9.	Cliquer sur le bouton pour ajouter une nouvelle entrée.
 10.	Remplir cette entrée avec les informations obtenues plus tôt. Laisser l’id vide, il sera populé automatiquement.
 
-__________________________________________
+
 
 ## 3. Ajout des programmes de l'école
 
