@@ -8,7 +8,7 @@ Ce document explique comment ajouter une nouvelle page à l’application **Find
 
 ### 1. Créer le composant de la nouvelle page
 
-Créer un fichier dans le dossier `/pages` pour y définir le nouveau composant d’écran.
+Créer un fichier dans le dossier `src/pages` pour y définir le nouveau composant d’écran.
 
 ```tsx
 // Exemple : src/pages/MyNewScreen.tsx
