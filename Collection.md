@@ -30,7 +30,7 @@
    L'historique ne conserve pas les conversations elles-mêmes : tout ce qui est lié au chat est géré par Stream Chat. L'historique en base de données garde uniquement la relation entre les deux utilisateurs. Ainsi, on sait qu’une conversation a eu lieu entre eux, mais c’est la seule information enregistrée dans notre base de données.
 
 
-## Fichier principal
+## Fichiers principaux
 
 Les composants principaux sont situés ici :  
 `src\pages\Collection.tsx`  
