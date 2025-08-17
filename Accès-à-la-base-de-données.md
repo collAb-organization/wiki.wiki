@@ -21,7 +21,7 @@ Cette couche encapsule les opérations CRUD sur les entités clés (utilisateurs
      const db = new Db();
      let dbInstance = await db.getDb();
      ```
-   - ⚠️ Assure-toi d’avoir `.env` avec `DATABASE_URL=...`
+   - ⚠️ Assure-toi d’avoir `.env` avec `DATABASE_URL={connection_string}`
 
 2. **Schéma des tables**  
    - Le schéma est centralisé dans `src/db/schema.ts` (types générés par Drizzle).
@@ -172,7 +172,7 @@ npm run db # -> Ouvre Drizzle Studio (configuré dans package.json)
 
 ### .env
 ```bash
-DATABASE_URL=...
+DATABASE_URL={connection_string}
 ```
 
 ## Ressources
