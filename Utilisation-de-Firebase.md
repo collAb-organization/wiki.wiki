@@ -26,7 +26,7 @@ Firebase est utilisé dans l’application pour deux principales raisons :
      - `signInWithEmailAndPassword(auth, email, password)` permet d’authentifier un utilisateur.
 
 5. **Gestion de session**
-   - La session est sauvegardé dans le hook personnalisé `useAuthenticationContext` se retrouvant dans `src/context/AuthProvider.tsx` qui surveille son état et qui est utilisé dans le reste des pages de l'application
+   - La session est sauvegardée dans le hook personnalisé `useAuthenticationContext` se retrouvant dans `src/context/AuthProvider.tsx` qui surveille son état et qui est utilisé dans le reste des pages de l'application.
 
 ### Fichiers principaux
 - `src/config/firebaseConfig.ts` – configuration de Firebase
@@ -47,9 +47,6 @@ Les photos des utilisateurs sont enregistrées dans la base de données Realtime
 
 Du côté de Firebase, notre Realtime Database enregistre les photos sous le format suivant :
 
-
- 
-
     users:{
 
           1: {
@@ -67,14 +64,11 @@ Du côté de Firebase, notre Realtime Database enregistre les photos sous le for
 
     }
 
-
-
 3. **Affichage des images**
 
 Pour permettre l’affichage, il faut utiliser une balise de type Image avec un URI spécifiant le base64 de la photo. Le résultat ressemble à ce qui suit :
 
 `<Image source={{ uri: data:image/jpeg;base64,${image en base64}}} style={styles.image} />`
-
 
 
 ### Fichiers principaux
