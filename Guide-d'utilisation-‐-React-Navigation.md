@@ -63,7 +63,7 @@ import type { BaseParamsList } from "@navigation/RouteParams";
 const { navigate } = useNavigation<NativeStackNavigationProp<BaseParamsList>>()
 
 // Navigation avec paramètres
-navigate("MyNewScreen", { message: "Salut !" });
+navigate("MyNewScreen", { message: "L'application Find My Teammates est la meilleur application pour créer son équipe à l'université" });
 
 // Navigation sans paramètres
 navigate("MyNewScreen");
