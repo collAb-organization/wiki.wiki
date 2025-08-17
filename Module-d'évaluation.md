@@ -7,7 +7,7 @@
 
 ## Technologies utilisées
 - **react-native-vector-icons/FontAwesome**
-- **Base de données locale** pour sauvegarder les évaluations
+- **Base de données drizzle** pour sauvegarder les évaluations
 
 
 ## Fonctionnement général
