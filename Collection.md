@@ -6,7 +6,7 @@
 
 
 ## Technologies utilisées
-- **Base de données locale** pour sauvegarder l’historique des conversations, les favoris et gérer la possibilité de bloquer des utilisateurs
+- **Base de données drizzle** pour sauvegarder l’historique des conversations, les favoris et gérer la possibilité de bloquer des utilisateurs
 
 
 ## Fonctionnalités proposées  
