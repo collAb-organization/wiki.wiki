@@ -5,7 +5,7 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
 
 ## Technologies utilisées
 - **Stream Chat** (`stream-chat` & `stream-chat-expo`)
-- **Base de données locale** pour archiver les relations de chat
+- **Base de données drizzle** pour archiver les relations de chat
 
 
 ## Fonctionnement général
@@ -19,7 +19,7 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
    - L'autre utilisateur est **temporairement connecté** à Stream pour être ajouté comme membre du canal (cela contourne les restrictions de rôle sur la plateforme de Stream Chat).
 
 3. **Archivage local**  
-   Une fois le channel créé, la combinaison `(userA, userB)` est enregistrée deux fois (dans les deux directions) dans une table locale `userChatArchiveTable` via `addUserChatArchive`.
+   Une fois le channel créé, la combinaison `(userA, userB)` est enregistrée deux fois (dans les deux directions) dans une table de notre base de donnée `userChatArchiveTable` via `addUserChatArchive`.
 
 4. **Affichage du chat**  
    Une fois prêt :
