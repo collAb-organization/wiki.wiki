@@ -18,7 +18,7 @@ Permettre aux utilisateurs d'initier une conversation privée avec un autre util
    - Un canal de type `messaging` est créé si besoin (s'il n'en existe pas déjà un pour cette conversation), puis surveillé (`watch()`).
    - L'autre utilisateur est **temporairement connecté** à Stream pour être ajouté comme membre du canal (cela contourne les restrictions de rôle sur la plateforme de Stream Chat).
 
-3. **Archivage local**  
+3. **Archivage**  
    Une fois le channel créé, la combinaison `(userA, userB)` est enregistrée deux fois (dans les deux directions) dans une table de notre base de donnée `userChatArchiveTable` via `addUserChatArchive`.
 
 4. **Affichage du chat**  
