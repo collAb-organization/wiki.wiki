@@ -30,7 +30,7 @@ export const MyNewScreen = ({ route, navigation }: NativeStackScreenProps<BasePa
 
 ### 2. Définir les paramètres dans `BaseParamsList`
 
-Dans le fichier des types de navigation (RouteParams.ts), ajouter l’entrée correspondante à la nouvelle page :
+Dans le fichier des types de navigation (`src/RouteParams.ts`), ajouter l’entrée correspondante à la nouvelle page :
 
 ```tsx
 export type BaseParamsList = {
