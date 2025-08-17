@@ -21,7 +21,7 @@ Cette couche encapsule les opérations CRUD sur les entités clés (utilisateurs
      const db = new Db();
      let dbInstance = await db.getDb();
      ```
-   - ⚠️ Assure-toi d’avoir `.env` avec `DATABASE_URL=postgresql://neondb_owner:npg_n0piCQFZP8vO@ep-polished-pine-a5ys8bzz-pooler.us-east-2.aws.neon.tech/neondb?sslmode=require`
+   - ⚠️ Assure-toi d’avoir `.env` avec `DATABASE_URL=...`
 
 2. **Schéma des tables**  
    - Le schéma est centralisé dans `src/db/schema.ts` (types générés par Drizzle).
