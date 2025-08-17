@@ -71,7 +71,7 @@ navigate("MyNewScreen");
 
 ## Fichiers principaux
 
-Les fichiers de navigations se trouvent dans le répertoire `src/navigation`
+Les fichiers de navigation se trouvent dans le répertoire `src/navigation`
 - `AppNavigator.tsx`
 - `MainNavigator.tsx`
 - `AuhtenticationNavigator.tsx`
