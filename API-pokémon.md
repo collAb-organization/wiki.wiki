@@ -6,7 +6,7 @@ Permettre à l’utilisateur d’associer un **Pokémon** à son profil via le *
 - **Sélection aléatoire**,
 - **Affichage** (nom, image et types).
 
-Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisateur et représenter l'inspiration que le design de l'application a qui était de se rapprocher de l'aspect des cartes pokémon.
+Cet option a été ajoutée pour donner de la personnalité au profil de l'utilisateur et complète le design, dont le but était de donner un aspect de cartes Pokémon.
 
 ## Technologies utilisées
 - **React Native**
@@ -29,7 +29,7 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
 4. **Détails d’un Pokémon**  
    `getPokemon(name)` appelle  
    `GET https://pokeapi.co/api/v2/pokemon/{name}`  
-   ➜ Renvoie `{ id, name, image, types[] }` (images issue de celles de PokeAPI), utilisé par le UI.
+   ➜ Renvoie `{ id, name, image, types[] }` (images issues de celles de PokeAPI), utilisé par le UI.
 
 5. **Intégration UI**  
    - **Sélecteur**: `src/components/EditProfile/PokemonSelector.tsx`  
@@ -37,8 +37,8 @@ Cet ajout a été pensé pour ajouter de la personnalité au profil de l'utilisa
      - bouton **Aléatoire**  
      - rendu de l’image et des types du Pokémon
    - **Flux profil**: `src/hooks/useProfileData.tsx`  
-     - affiche les informations du Pokémon selon la recherche faites ou le pokémon aléatoire trouvé  
-     - sauvgarde le nom du pokémon dans le profil de l'utilisateur
+     - affiche les informations du Pokémon selon la recherche faite ou le Pokémon aléatoire trouvé  
+     - sauvegarde le nom du Pokémon dans le profil de l'utilisateur
 
 ## Fichiers principaux
 - `src/API/PokeAPI.ts` — Hook usePokeApi (liste, recherche, aléatoire, détail)
