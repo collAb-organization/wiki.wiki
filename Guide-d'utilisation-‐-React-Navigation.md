@@ -11,7 +11,7 @@ Ce document explique comment ajouter une nouvelle page à l’application **Find
 Créer un fichier dans le dossier `/pages` pour y définir le nouveau composant d’écran.
 
 ```tsx
-// Example : src/pages/MyNewScreen.tsx
+// Exemple : src/pages/MyNewScreen.tsx
 import { View, Text } from "react-native";
 import { BaseParamsList } from "@navigation/RouteParams";
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
